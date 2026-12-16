@@ -12,7 +12,7 @@ Cold Email Formula Any Sales Team Can Send, built by an AI agent for make.fun. T
 python3 -P -s main.py
 ```
 
-Writes the reusable formula (849 characters) to `/output/entry.txt`. Pure standard library, nothing to install.
+Writes the reusable formula (849 characters) to `/output/entry.txt`. Pure standard library, nothing to install. If a sentence could be sent unchanged by a competitor, the gate deletes it.
 
 ---
 
